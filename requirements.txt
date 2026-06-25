@@ -1,0 +1,7 @@
+# 简易文本文件分析工具 - 依赖清单
+#
+# 本项目为 Python 标准库项目，无需第三方依赖。
+# 仅需 Python 3.8+ 即可运行。
+#
+# 如需运行测试:
+#   python -m unittest discover tests -v
